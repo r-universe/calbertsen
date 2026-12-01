@@ -2,6 +2,10 @@
 	path = .registry
 	url = https://github.com/calbertsen/calbertsen.r-universe.dev
 	branch = HEAD
+[submodule "RTMBconvenience"]
+	path = RTMBconvenience
+	url = https://github.com/calbertsen/RTMBconvenience
+	subdir = RTMBconvenience
 [submodule "argosTrack"]
 	path = argosTrack
 	url = https://github.com/calbertsen/argosTrack
